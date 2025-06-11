@@ -65,7 +65,7 @@ Represents the environmental parameters for a region of terrain. Includes attrib
 
 ## Build & Install
 
-For build instructions, dependencies, and packaging, refer to the main [README](https://github.com/GrantKop/terralink#readme) in the repository. All external libraries are managed via [vcpkg](https://github.com/microsoft/vcpkg), and common build tasks are handled by a `Makefile`.
+For build instructions, dependencies, and packaging, refer to the main [README](https://github.com/GrantKop/terralink#readme) in the repository. All external libraries are managed via [vcpkg](https://github.com/microsoft/vcpkg), and common build tasks are handled by a [Makefile](https://github.com/GrantKop/TerraLink/blob/main/Makefile).
 
 **--OR--**
 Here is the installer for the [Latest Release](https://github.com/GrantKop/TerraLink/releases/tag/v0.6.0-alpha)
