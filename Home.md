@@ -70,7 +70,7 @@ Here is the installer for the [Latest Release](https://github.com/GrantKop/Terra
 
 ## License
 
-TerraLink is licensed under the MIT License.
+TerraLink is licensed under the MIT License. You can read more [here](https://github.com/GrantKop/TerraLink/blob/main/LICENSE)
 
 ## Author
 
