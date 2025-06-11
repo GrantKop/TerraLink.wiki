@@ -20,7 +20,7 @@ TerraLink began as a way for me to further explore computer graphics and network
 At the same time, I needed 5 additional elective credits to complete my degree. Turning this into a CS406 independent study project gave me the time to achieve my goal in a meaningful and structured way.
 
 ### Original Project Proposal
-Attached here is the original proposal I submitted to the university, outlining what I planned to complete within 10 weeks. As of now, I have taken about 12 weeks (2 weeks of prep before the term) and around ~350-400 hours total on this project.
+Attached here is the original proposal I submitted to the university, outlining what I planned to complete within 10 weeks. As of now, I have taken about 12 weeks (2 weeks of prep before the term) and around ~350 hours total on this project.
 
 - [CS406 Project Proposal - Grant Kopczenski.pdf](https://github.com/user-attachments/files/20683517/CS406.Project.Proposal.-.Grant.Kopczenski.pdf)
 
