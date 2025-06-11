@@ -173,7 +173,7 @@ All chunk queues are wiped when the player moves a chunk. This keeps the threads
 
 Chunks beyond view distance:
 
-- Are enqueued to `chunkRemovalQueue`
+- Are enqueued to `chunkRemovalQueue` from the `managerThread`
 - Saved if applicable
 - GPU buffers are released
 
