@@ -34,9 +34,6 @@ At the same time, I needed 5 additional elective credits to complete my degree. 
 - [[Networking and Chunk Streaming]]  
   Describes the client-server architecture and how chunks are requested, sent, and stored using UDP and TCP.
 
-- [[Chunk Saving and Persistence]]  
-  Explains when and how chunk data is serialized and compressed with Zstandard for permanent storage.
-
 - [[Block and Biome Registration]]  
   Shows how block types, textures, and biome data are registered and queried during generation and rendering.
 
