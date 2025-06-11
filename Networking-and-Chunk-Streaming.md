@@ -10,7 +10,7 @@ TerraLink supports 3 (2) roles:
 
 - **Client**: Connects to a remote server and requests chunk data.
 - **Server**: Responds to chunk requests, accepts updates, and stores chunk files.
-- **Host**: Runs a client and server simultaneously on the same machine. (Host is currently not fully implemented)
+- **Host**: Runs a client and server simultaneously on the same instance. (Host is currently not fully implemented)
 
 The role is defined in `network.settings`.
 
