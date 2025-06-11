@@ -4,16 +4,12 @@ Welcome to the internal documentation for **TerraLink**, a procedural terrain en
 
 This wiki serves as a detailed reference for how major systems in the engine work, if anyone is interested
 
----
-
 ## What Is TerraLink?
 
 TerraLink is a sandbox-style terrain engine where the world is built from procedurally generated chunks. It uses a modular and performance-focused architecture with separate systems for chunk generation, rendering, networking, and saving. The engine supports:
 - Singleplayer (offline) mode
 - Client mode for connecting to dedicated servers
 - Dedicated servers with persistent terrain saves
-
----
 
 ## Why is TerraLink?
 
@@ -75,8 +71,6 @@ Here is the installer for the [Latest Release](https://github.com/GrantKop/Terra
 ## License
 
 TerraLink is licensed under the MIT License.
-
----
 
 ## Author
 
