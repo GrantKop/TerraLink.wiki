@@ -41,20 +41,20 @@ At the same time, I needed 5 additional elective credits to complete my degree. 
   Overview of OpenGL and OpenAL usage, including VAO/VBO setup, shaders, and music and sound initialization.
 
 ### Important Classes, Objects, and Structs
-- [[Thread Safe Queues]]  
-  A lightweight, blocking work queue used throughout the engine to safely coordinate work between background threads (e.g., for chunk generation, mesh upload, and saving). Prevents contention and keeps threads efficient.
+- [[Thread Safe Queues]]
+A lightweight, blocking work queue used throughout the engine to safely coordinate work between background threads (e.g., for chunk generation, mesh upload, and saving). Prevents contention and keeps threads efficient.
 
 - [[Shader]]
-  Wraps OpenGL shader compilation and program linking. Used to set uniforms like lighting, fog, camera matrices, and more. Includes methods like `use()`, `setUniform()`, and `deleteShader()`.
+Wraps OpenGL shader compilation and program linking. Used to set uniforms like lighting, fog, camera matrices, and more. Includes methods like `use()`, `setUniform()`, and `deleteShader()`.
 
-- [[Chunk]]  
-  Represents a chunk of the world grid. Holds block data (`std::array<uint16_t, CHUNK_VOLUME>`), mesh data (vertex/index buffers), and OpenGL resources (VAO). Each chunk has a position, upload state, and generation status.
+- [[Chunk]]
+Represents a chunk of the world grid. Holds block data (`std::array<uint16_t, CHUNK_VOLUME>`), mesh data (vertex/index buffers), and OpenGL resources (VAO). Each chunk has a position, upload state, and generation status.
 
-- [[Player]] 
-  Stores player state, including position, movement, camera, and input. Handles player physics, collision detection, and interaction with the world. Also responsible for generating and following the camera matrix used for rendering.
+- [[Player]]
+Stores player state, including position, movement, camera, and input. Handles player physics, collision detection, and interaction with the world. Also responsible for generating and following the camera matrix used for rendering.
 
-- [[Biome]]  
-  Represents the environmental parameters for a region of terrain. Includes attributes like temperature, humidity, height noise settings, and default block types for the surface and underground layers. Used during terrain generation to blend terrain features based on climate.
+- [[Biome]]
+Represents the environmental parameters for a region of terrain. Includes attributes like temperature, humidity, height noise settings, and default block types for the surface and underground layers. Used during terrain generation to blend terrain features based on climate.
 
 ---
 
