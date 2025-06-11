@@ -2,7 +2,7 @@
 
 Welcome to the internal documentation for **TerraLink**, a procedural terrain engine built in C++ with OpenGL. TerraLink supports multithreaded terrain generation, real-time mesh streaming, and multiplayer networking using a custom UDP/TCP protocol.
 
-This wiki serves as a detailed reference for how major systems in the engine work — useful for contributors, maintainers, and future development.
+This wiki serves as a detailed reference for how major systems in the engine work, if anyone is interested
 
 ---
 
