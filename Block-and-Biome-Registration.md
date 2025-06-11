@@ -15,7 +15,7 @@ Each block is defined by:
 - **Name / Type**: Identified by string (e.g., `"stone"`)
 - **Model**: Determines how the block is rendered
   - `"block_full"`: Cube with identical or side-based textures
-  - `"cross"`: X-shaped transparent models (e.g., flowers)
+  - `"cross"`: X-shaped transparent models (e.g., grass and flowers)
   - `"covered_cross"`: Cross model embedded inside 2 additional slanted faces, used for the dead bush
 - **Textures**: A mapping of face names to texture names
 - **Solid / Transparent / Air**: Flags for collision and rendering behavior
