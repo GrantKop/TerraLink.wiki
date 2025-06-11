@@ -112,7 +112,7 @@ Biome data is stored in a static registry defined in `BiomeRegistry`.
 
 ### Accessing Biomes
 
-Each biome is represented as a `Biome` struct with attributes like name, temperature, and terrain settings.
+Each biome is represented as a [[Biome]] struct with attributes like name, temperature, and terrain settings.
 
 Access functions:
 
