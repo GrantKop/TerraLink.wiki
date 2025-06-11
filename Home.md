@@ -74,7 +74,7 @@ TerraLink is licensed under the MIT License. You can read more [here](https://gi
 
 ## Author
 
-Created by **Grant Kopczenski** as part of CS406 (Remote Procedural Terrain Generation) at Oregon State University.
+Created by **Grant Kopczenski** as part of CS406 Projects (Remote Procedural Terrain Generation) at Oregon State University.
 
 ## Credits
 
