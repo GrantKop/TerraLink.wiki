@@ -68,10 +68,6 @@ Here is the installer for the [Latest Release](https://github.com/GrantKop/Terra
 
 ---
 
-## License
-
-TerraLink is licensed under the MIT License. You can read more [here](https://github.com/GrantKop/TerraLink/blob/main/LICENSE)
-
 ## Author
 
 Created by **Grant Kopczenski** as part of CS406 Projects (Remote Procedural Terrain Generation) at Oregon State University.
@@ -86,4 +82,8 @@ Created by **Grant Kopczenski** as part of CS406 Projects (Remote Procedural Ter
 
 - **Sound Effects** from [Freesound.org](https://freesound.org/)  
   Various sound effects (e.g. Block placement, destruction, and walk sounds) were sourced and adapted from Freesound under Creative Commons licenses.
+
+## License
+
+TerraLink is licensed under the MIT License. You can read more [here](https://github.com/GrantKop/TerraLink/blob/main/LICENSE)
 
